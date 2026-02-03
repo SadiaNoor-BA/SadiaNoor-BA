@@ -1,4 +1,4 @@
-# Hi, I'm [Sadia Noor] 👋
+# Hi, I'm Sadia Noor 👋
 
 ### 🎓 Financial Business Analyst | MBA (Finance) 
 I am a finance professional dedicated to bridging the gap between traditional business logic and modern data analytics. With a background in Accounting and Finance, I leverage **SQL** and **Technical Analysis** to turn complex financial data into actionable business insights.
@@ -19,7 +19,7 @@ I am a finance professional dedicated to bridging the gap between traditional bu
 ---
 
 ### 📫 Connect with me:
-- **LinkedIn:** [Linkedin](www.linkedin.com/in/sadia-noor-mba)
-- **Email:** [Email](sadianoor688@gmail.com)
+- **LinkedIn:** (www.linkedin.com/in/sadia-noor-mba)
+- **Email:** (sadianoor688@gmail.com)
 
 *"Leveraging data to solve the math problems of business."*
