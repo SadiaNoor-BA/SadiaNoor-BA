@@ -13,13 +13,13 @@ I am a finance professional dedicated to bridging the gap between traditional bu
 ---
 
 ### 📂 Featured Projects
-- **[Credit Risk Analysis]** - A SQL-based project analyzing loan default rates using real-world datasets.
-- **[Financial Statement Automation]** - Using data logic to automate standard accounting ratio calculations.
+- **Credit Risk Analysis** - A SQL-based project analyzing loan default rates using real-world datasets.
+- **Financial Statements Automation** - Using data logic to automate standard accounting ratio calculations.
 
 ---
 
 ### 📫 Connect with me:
-- **LinkedIn:** (www.linkedin.com/in/sadia-noor-mba)
-- **Email:** (sadianoor688@gmail.com)
+- **LinkedIn:** www.linkedin.com/in/sadia-noor-mba
+- **Email:** sadianoor688@gmail.com
 
 *"Leveraging data to solve the math problems of business."*
