@@ -19,7 +19,7 @@ I am a finance professional dedicated to bridging the gap between traditional bu
 ---
 
 ### 📫 Connect with me:
-- **LinkedIn:** [Insert your LinkedIn Link here]
-- **Email:** [Insert your Email here]
+- **LinkedIn:** [Linkedin](www.linkedin.com/in/sadia-noor-mba)
+- **Email:** [Email](sadianoor688@gmail.com)
 
 *"Leveraging data to solve the math problems of business."*
