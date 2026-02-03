@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm [Sadia Noor] 👋
 
-<!--
-**SadiaNoor-BA/SadiaNoor-BA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Financial Business Analyst | MBA (Finance) 
+I am a finance professional dedicated to bridging the gap between traditional business logic and modern data analytics. With a background in Accounting and Finance, I leverage **SQL** and **Technical Analysis** to turn complex financial data into actionable business insights.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ My Toolkit
+- **Finance:** Financial Modeling, Ratio Analysis, Risk Assessment, IFRS/GAAP.
+- **Data:** SQL (MySQL, PostgreSQL), Excel (Advanced), GitHub.
+- **Business:** Requirement Documentation (BRD), Process Mapping, MBA Logic.
+
+---
+
+### 📂 Featured Projects
+- **[Credit Risk Analysis]** - A SQL-based project analyzing loan default rates using real-world datasets.
+- **[Financial Statement Automation]** - Using data logic to automate standard accounting ratio calculations.
+
+---
+
+### 📫 Connect with me:
+- **LinkedIn:** [Insert your LinkedIn Link here]
+- **Email:** [Insert your Email here]
+
+*"Leveraging data to solve the math problems of business."*
